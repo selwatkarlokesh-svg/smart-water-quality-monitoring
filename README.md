@@ -39,7 +39,10 @@ Add photographs of the actual hardware prototype here.
 
 ## 7. Project Status
 Academic prototype.
+
+
 ##Deep explaination
+
 1. BUILT — What did We build?
 Developed a prototype of a water filtration and monitoring system.
 Used ESP32 as the main microcontroller.
@@ -64,7 +67,7 @@ We should not claim that the water is safe to drink without proper laboratory te
 
 <img width="1600" height="1066" alt="complete filteration and monitoring setup" src="https://github.com/user-attachments/assets/49c2c543-dd78-4bf7-99f7-6352cd82bf89" />
 
-##Video Explaination
+
 
 
 
