@@ -39,6 +39,39 @@ Add photographs of the actual hardware prototype here.
 
 ## 7. Project Status
 Academic prototype.
+##Deep explaination
+1. BUILT — What did We build?
+Developed a prototype of a water filtration and monitoring system.
+Used ESP32 as the main microcontroller.
+Integrated TDS and turbidity sensors in the clean-water tank.
+Added an OLED display to show water-quality readings.
+Used a multi-stage filtration process.
+
+3. HOW — How did we implement it?
+Water is pumped from the input bucket into the filtration unit.
+Water passes through the filter candle, carbon filter, sediment filter, RO membrane and UV filter.
+RO reject water is discharged separately.
+Filtered water is collected in the clean-water tank.
+TDS and turbidity sensors measure the water parameters.
+
+3. TESTED — How did you test it?
+This section needs your actual testing procedure and observations.
+We should document which sensor readings changed, whether the OLED displayed them correctly, and how you checked the filtration process.
+We should not claim that the water is safe to drink without proper laboratory testing.
+
+
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-07 at 9 06 43 PM" src="https://github.com/user-attachments/assets/74b00aab-b6ff-496d-804e-2c76b0e4a98c" />
+
+<img width="1600" height="1066" alt="complete filteration and monitoring setup" src="https://github.com/user-attachments/assets/49c2c543-dd78-4bf7-99f7-6352cd82bf89" />
+
+##Video Explaination
+
+
+
+
+
+
+
 
 
 
