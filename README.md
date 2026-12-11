@@ -27,9 +27,11 @@ The system uses an ESP32 microcontroller to collect readings from TDS and turbid
 - Embedded C / Arduino programming
 - Sensor interfacing
 - OLED display
-
+- 
 ## 5. Project Images
-Add photographs of the actual hardware prototype here.
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-07 at 9 06 43 PM" src="https://github.com/user-attachments/assets/74b00aab-b6ff-496d-804e-2c76b0e4a98c" />
+<img width="1600" height="1066" alt="complete filteration and monitoring setup" src="https://github.com/user-attachments/assets/49c2c543-dd78-4bf7-99f7-6352cd82bf89" />
+
 
 ## 6. My Learning
 - Microcontroller interfacing
@@ -41,7 +43,7 @@ Add photographs of the actual hardware prototype here.
 Academic prototype.
 
 
-##Deep explaination
+## Deep explaination
 
 1. BUILT — What did We build?
 Developed a prototype of a water filtration and monitoring system.
@@ -61,11 +63,6 @@ TDS and turbidity sensors measure the water parameters.
 This section needs your actual testing procedure and observations.
 We should document which sensor readings changed, whether the OLED displayed them correctly, and how you checked the filtration process.
 We should not claim that the water is safe to drink without proper laboratory testing.
-
-
-<img width="1600" height="1200" alt="WhatsApp Image 2026-12-07 at 9 06 43 PM" src="https://github.com/user-attachments/assets/74b00aab-b6ff-496d-804e-2c76b0e4a98c" />
-
-<img width="1600" height="1066" alt="complete filteration and monitoring setup" src="https://github.com/user-attachments/assets/49c2c543-dd78-4bf7-99f7-6352cd82bf89" />
 
 
 
